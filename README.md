@@ -28,5 +28,30 @@ Click below to explore the live dashboard
 - [View dashboard](https://public.tableau.com/views/tableau_capstone_17737184244970/Overview?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 ## Dataset
 - [Click here for dataset used for the project](./dataset/Choco_de%20_Luxe_Data.xlsx)
+## Insights
+- Italy, Spain, and Netherlands are the top-performing countries, with sales volumes above 32K.
+- France lags significantly behind, despite strong delivery success —suggesting weak market penetration or low brand awareness.
+- Germany and Belgium show moderate sales but also suffer from low delivery success rates (93%), which may be suppressing growth.
+- Website leads in both profit and sales transaction, indicating that it is the strongest channel overall
+- Warehouse shows fewer transactions than website, but higher average value per transaction (£692,753.56 / 299=2316)suggesting bulk buying
+- Social Media underperforms in both metrics
+- Using the €100,000 profit target, 11 Reps met the target, while the remaining 14 reps fell below target. The performance gap is wide, indicating the need for coaching, territory review, and margin‑focused incentives
+- Dark Chocolate leads with £638K profit, followed by Milk and Nut Chocolate.
+- Drinking Chocolate and White Chocolate underperform, indicating weak margin contribution
+## Strategic Recommendations
+1. Delivery
+- Audit logistics in Germany and Belgium to improve consistency.
+2. Channels
+- Boost Website retention and product discovery.
+- Refine Social Media strategy for organic product promotion.
+Expand Warehouse bulk organic bundles.
+3. Sales Team
+- Coach underperformers.
+Introduce margin-based incentives.
+4. Products
+- Promote high-margin categories.
+- Improve visibility and pricing strategy for organic products.
+
+
 
 
