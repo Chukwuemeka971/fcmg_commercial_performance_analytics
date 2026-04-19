@@ -103,6 +103,14 @@ By identifying underperforming regions, inefficient delivery operations, and gap
 
 The recommendations support improved margin performance, stronger sales productivity, and better alignment between product strategy and customer demand.
 
+---
+## Tools & Techniques
+
+- **Tableau** – Built interactive dashboards to analyse revenue, profitability, delivery performance, and sales trends across markets, channels, and products  
+- **Data Modelling** – Designed fact and dimension structures (Sales, Product, Location, Salesperson) to enable scalable and flexible analysis  
+- **Data Analysis** – Performed segmentation across countries, channels, products, and sales teams to identify performance gaps and revenue drivers  
+- **Business Intelligence** – Developed KPI frameworks including revenue, profit, delivery success rate, and salesperson performance against targets  
+
 
 
 
