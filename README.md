@@ -1,11 +1,5 @@
 ## Commercial Performance & Profitability Analytics for a European FMCG Brand
 ![](./Images/chocolate_pics.png)
-## Project Description
-Conducted an end-to-end commercial performance and profitability analysis for Choco de Luxe, a European FMCG brand, to address the lack of a unified performance view across markets.
-
-Analysed £5.32M in revenue across countries, sales channels, products, and sales teams using Tableau. Identified delivery inefficiencies (93% success rate in key markets), underperforming channels and product segments, and significant sales performance gaps against a €100K profit target.
-
-Delivered actionable recommendations to improve logistics efficiency, optimise channel profitability, increase focus on high-margin products, and enhance sales productivity.
 ## Overview
 Choco de Luxe is a premium chocolate brand headquartered in Brussels, operating across multiple European markets and sales channels including retail, online, and wholesale distribution.
 
