@@ -1,16 +1,9 @@
 ## Commercial Performance & Profitability Analytics for a European FMCG Brand
 ![](./Images/chocolate_pics.png)
-## Overview
-Choco de Luxe is a premium chocolate brand headquartered in Brussels, operating across multiple European markets and sales channels including retail, online, and wholesale distribution.
+## Business Introduction
+Choco de Luxe is a premium artisanal chocolate brand based in Brussels, operating across multiple European markets through retail, online, and supermarket channels.
 
-The business lacked a unified performance framework to monitor:
-- Regional sales performance
-- Delivery efficiency
-- Channel profitability
-- Product performance
-- Sales team productivity
-
-As a result, leadership had limited visibility into revenue drivers, operational inefficiencies, and profit leakage across markets.
+As the business expands its product portfolio and geographic footprint, it faces increasing complexity in understanding performance across regions, channels, and product lines. This project focuses on analysing commercial performance to uncover growth opportunities, optimise sales strategy, and support data-driven decision-making.
 
 ---
 ## Business Challenge
@@ -29,6 +22,17 @@ The company faced several commercial and operational challenges:
 ---
 ## Rationale For The Project
 Without a centralized performance view, the business risked continued leakage in underperforming territories, inefficient salesforce deployment, and poor product mix decisions impacting profitability. A data-driven BI solution enables proactive intervention, revenue optimization, and scalable performance management across markets.
+
+---
+## Key Business Questions
+
+The objective of this project was to analyse commercial performance and provide actionable insights across the following areas:
+
+- Location Performance: Compare sales volume and delivery success to identify high-performing and underperforming regions
+- Channel Effectiveness: Evaluate how retail, online, and supermarket channels impact revenue, profitability, and transaction volume
+- Salesperson Productivity: Assess individual performance against a €100,000 profit target to identify top and low performers
+- Product Profitability: Analyse margin contribution by product line and category to determine the most profitable offerings
+- Organic Product Demand: Compare organic vs non-organic product performance across channels to inform product strategy and marketing decisions
 
 ---
 ## Aim Of The Project
