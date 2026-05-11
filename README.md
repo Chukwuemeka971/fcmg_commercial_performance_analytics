@@ -94,7 +94,7 @@ Click below to explore the live dashboard
   Focus on high-margin products such as Dark Chocolate while improving pricing, visibility, and promotion of underperforming and organic product lines.
 
   ---
-  ## Business Impact
+## Business Impact
 This analysis provides a data-driven framework for improving revenue performance and profitability across markets.
 
 By identifying underperforming regions, inefficient delivery operations, and gaps in channel and sales performance, the business can take targeted actions to reduce revenue leakage and optimise resource allocation.
